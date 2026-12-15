@@ -6,7 +6,7 @@ si se cumplieron, porque  aprendi bastante sobre lenguajes y estructuras que ant
 
 - Destaca tu satisfacción con lo aprendido: ¿qué actividades del curso contribuyeron más a afianzar tus conocimientos, y por qué?
 
-los laboratorios practicos ayudaron mucho a afianzar mi conociemiento, porque ayudaba a reforzar lo que se impartia teoricamente 
+los laboratorios practicos ayudaron mucho a afianzar mi conociemiento, porque ayudaba a reforzar lo que se impartia teoricamente
 
 - ¿Qué áreas debes mejorar? ¿Por qué?
 
